@@ -1,7 +1,7 @@
 ﻿using AzmoonYar.Application.DTOs.Auth;
 using AzmoonYar.Application.Exceptions;
 using AzmoonYar.Application.Interfaces;
-using Google.Apis.Auth;
+using Google.Apis .Auth;
 using Microsoft.Extensions.Configuration;
 
 namespace AzmoonYar.Infrastructure.Authentication;
@@ -26,7 +26,7 @@ public class GoogleTokenValidator(IConfiguration configuration) : IGoogleTokenVa
                 payload.GivenName ?? "",
                 payload.FamilyName ?? "");
         }
-        catch (InvalidJwtException)
+        catch (Exception ex)
         {
             throw new AuthenticationFailedException();
         }

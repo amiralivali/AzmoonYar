@@ -18,6 +18,7 @@ public static class BookContractMapping
             request.Picture?.OpenReadStream(),
             request.Picture?.FileName,
             request.Picture?.ContentType,
+            request.BookDescription,
             request.LessonRequests.Select(x => new CreateLessonDto(x.LessonNumber,x.Title)).ToList());
     }
     public static UpdateBookDto ToDto(this UpdateBookRequest request)
@@ -28,6 +29,7 @@ public static class BookContractMapping
             request.Picture?.OpenReadStream(),
             request.Picture?.FileName,
             request.Picture?.ContentType,
+            request.BookDescription,
             request.UpdateLessonRequests.Select(x => new UpdateLessonDto(x.LessonNumber,x.Title)).ToList());
     }
     public static BookResponse ToResponse(this BookDto dto)
@@ -37,6 +39,7 @@ public static class BookContractMapping
             dto.Grade,
             dto.Picture,
             dto.BookSource,
+            dto.BookDescription,
             dto.CreatedAt,
             dto.Lessons.Select(x=>new LessonResponse(x.Id,x.LessonName,x.LessonCount)).ToList());
     }

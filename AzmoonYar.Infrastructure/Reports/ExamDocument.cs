@@ -200,7 +200,7 @@ public class ExamDocument(Exam exam) : IDocument
         if (string.IsNullOrWhiteSpace(text)) return;
         
         grid.Item().Row(row =>
-        {
+        { 
             row.AutoItem().Text("[   ] ").FontSize(10);
             row.AutoItem().PaddingRight(2).Text(prefix).Bold().FontSize(10);
             row.RelativeItem().PaddingRight(5).Text(text).FontSize(11);

@@ -13,6 +13,7 @@ public class DashboardCache(ICacheService service)
         Func<CancellationToken, Task<SummaryDto>> factory,
         CancellationToken cancellationToken = default)
         => factory(cancellationToken);
+    
 
     public async Task InvalidateAsync(long userId, CancellationToken cancellationToken)
     {

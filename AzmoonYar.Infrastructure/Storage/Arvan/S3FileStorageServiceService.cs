@@ -34,7 +34,7 @@ public class S3FileStorageServiceService(IAmazonS3 s3Client, IOptions<ArvanStora
             throw new UploadPhotoException(ex);
         }
 
-        return key;
+        return GetFileUrl(key);
     }
 
     public async Task DeleteAsync(string fileKey, CancellationToken ct = default)

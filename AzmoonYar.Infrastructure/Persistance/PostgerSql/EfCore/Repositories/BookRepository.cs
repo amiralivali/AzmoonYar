@@ -58,8 +58,10 @@ public class BookRepository(AzmoonYarDbContext context) : RepositoryBase<Book>(c
         => await Context.Books.Include(x => x.Lessons).Where(x => x.Id == bookId).SelectMany(x => x.Lessons)
             .ToListAsync(cancellationToken);
 
-    public async Task<int> GetLessonCount(CancellationToken cancellationToken = default)
-        => await Context.Lessons.AsNoTracking().CountAsync(cancellationToken);
+    public async Task<int> GetLessonCount(long userId,CancellationToken cancellationToken = default)
+        => await Context.Lessons.Include(x=>x.Book).AsNoTracking()
+            .Where(x=>x.Book.UserId==userId || x.Book.BookSource == BookSource.System)
+            .CountAsync(cancellationToken);
 
     public async Task<IReadOnlyCollection<Lesson>> GetLessonsByLessonIds(
         List<long> lessonsIds,
@@ -71,5 +73,11 @@ public class BookRepository(AzmoonYarDbContext context) : RepositoryBase<Book>(c
 
         return lessons.Count != lessonsIds.Distinct().Count() ? throw new LessonNotFoundException() :
             lessons;
+    }
+
+    public async Task<int> CountAsync(long userId, CancellationToken cancellationToken = default)
+    {
+        return await Context.Books.Where(x => x.UserId == userId || x.BookSource == BookSource.System)
+            .CountAsync(cancellationToken);
     }
 }

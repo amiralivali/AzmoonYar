@@ -1,8 +1,11 @@
-﻿using AzmoonYar.API.Contracts.User;
+﻿using System.Text.RegularExpressions;
+using AzmoonYar.API.Contracts.User;
 using AzmoonYar.API.Validators.Messages;
-using AzmoonYar.API.Validators.Patterns;
 using AzmoonYar.Domain.Constants;
 using FluentValidation;
+using AzmoonYar.API.Validators.Patterns;
+
+
 
 namespace AzmoonYar.API.Validators.Validations;
 
@@ -20,9 +23,8 @@ public class CreateUserValidator : AbstractValidator<CreateUserRequest>
             .MaximumLength(UserConstants.LastNameMaxLength).WithMessage(UserValidationMessages.LastNameMaxLengthInvalid)
             .Matches(RegexPattern.PersianOrEnglishLetters).WithMessage(UserValidationMessages.LastNameInvalidFormat);
 
-        RuleFor(x => x.Email)
-            .MaximumLength(UserConstants.EmailMaxLength).WithMessage(UserValidationMessages.EmailMaxLengthInvalid)
-            .EmailAddress().WithMessage(UserValidationMessages.EmailInvalid);
+        // RuleFor(x => x.Email)
+        //     .EmailAddress().WithMessage(UserValidationMessages.EmailInvalid);
         
         RuleFor(x => x.Password)
             .NotEmpty().WithMessage(UserValidationMessages.PasswordRequired)

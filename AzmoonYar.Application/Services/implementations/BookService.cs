@@ -29,6 +29,10 @@ public class BookService(IBookRepository repository,
     public async Task<BookDto> AddAsync(CreateBookDto dto,CancellationToken cancellationToken = default)
     {
         var book = new Book(dto.BookName,dto.UserId, dto.Grade,BookSource.User);
+        if (!string.IsNullOrEmpty(book.BookDescription))
+        {
+            book.SetBookDescription(book.BookDescription);
+        }
         if (dto.CoverImageStream is not null)
         {
             var imageKey = await fileStorageService.UploadAsync(
@@ -74,6 +78,10 @@ public class BookService(IBookRepository repository,
         var book = await repository.GetByIdAsync(id, cancellationToken)
                    ?? throw new EntityNotFoundException(nameof(Book), id);
         book.UpdateBook(dto.BookName, dto.Grade,BookSource.User);
+        if (!string.IsNullOrEmpty(book.BookDescription))
+        {
+            book.SetBookDescription(book.BookDescription);
+        }
         if (dto.CoverImageStream is not null)
         {
             var imageKey = await fileStorageService.UploadAsync(
@@ -126,6 +134,7 @@ public class BookService(IBookRepository repository,
         book.Grade,
         book.Picture,
         book.BookSource,
+        book.BookDescription,
         book.CreatedAt,
         book.Lessons.Select(x => new LessonDto(x.Id, x.LessonName, x.LessonCount)).ToList());
 

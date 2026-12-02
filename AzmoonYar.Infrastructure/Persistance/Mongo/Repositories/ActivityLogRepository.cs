@@ -61,11 +61,11 @@ public class ActivityLogRepository(MongoContext context) : IActivityLogRepositor
             totalPages);
     }
 
-    public async Task<List<ActivityLog>> GetRecent(
+    public async Task<List<ActivityLog>> GetRecent(long userId,
         CancellationToken cancellationToken = default)
     {
         return await Collection
-            .Find(_ => true)
+            .Find(x => x.UserId == userId)
             .SortByDescending(x => x.CreatedAt)
             .Limit(5)
             .ToListAsync(cancellationToken);

@@ -10,5 +10,6 @@ public interface IExamRepository : IRepository<Exam>
 {
     Task<PagedResult<Exam>> GetAllAsync(ExamQueryFilterSpec queryFilterSpec,
         CancellationToken cancellationToken);
+    Task<int> CountAsync(long userId,CancellationToken cancellationToken = default);
     byte[] GenerateExamPdf(Exam exam);
 }

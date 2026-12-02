@@ -7,4 +7,5 @@ public record CreateBookDto(string BookName,
     Stream? CoverImageStream,
     string? CoverImageFileName,
     string? CoverImageContentType,
+    string? BookDescription,
     List<CreateLessonDto> CreateLessonDtos);

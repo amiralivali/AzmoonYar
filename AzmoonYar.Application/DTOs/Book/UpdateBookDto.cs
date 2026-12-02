@@ -7,4 +7,5 @@ public record UpdateBookDto(string BookName,
     Stream? CoverImageStream,
     string? CoverImageFileName,
     string? CoverImageContentType,
+    string? BookDescription,
     List<UpdateLessonDto> UpdateLessonDtos);

@@ -5,6 +5,8 @@ namespace AzmoonYar.API.Validators.Messages;
 public static class UserValidationMessages
 {
     public const string PhoneNumberRequired = "شماره تلفن الزامی است";
+    public const string PhoneNumberValid = "شماره تلفن معتبر نمیباشد";
+
     
     public const string FirstNameRequired = "نام الزامی است";
     public const string FirstNameInvalidFormat = "نام فقط باید شامل حروف باشد";

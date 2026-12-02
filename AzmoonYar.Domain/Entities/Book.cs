@@ -12,6 +12,7 @@ public class Book
     public string BookName { get; private set; } = null!;
     public Grade Grade { get; private set; }
     public BookSource BookSource { get; private set; }
+    public string? BookDescription { get; private set; }
     public string? Picture { get; private set; }
     public DateTimeOffset CreatedAt { get; private set; }
 
@@ -31,6 +32,11 @@ public class Book
         UserId = userId;
     }
 
+    public void SetBookDescription(string bookDescription)
+    { 
+        BookDescription = bookDescription;
+    }
+    
     public void UpdateBook(
         string bookName,
         Grade grade,

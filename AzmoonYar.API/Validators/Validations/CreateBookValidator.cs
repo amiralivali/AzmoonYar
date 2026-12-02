@@ -29,10 +29,12 @@ public class CreateBookValidator : AbstractValidator<CreateBookRequest>
                 .Must(fileName => BookConstants.AllowedPictureExtensions.Contains(Path.GetExtension(fileName).ToLowerInvariant()))
                 .WithMessage(BookValidationMessages.AllowedPictureExtensions);
         });
+         
         
-        RuleFor(x => x.LessonRequests)
-            .NotEmpty()
-            .WithMessage("کتاب باید حداقل یک درس داشته باشد.");
+        
+        // RuleFor(x => x.LessonRequests)
+        //     .NotEmpty()
+        //     .WithMessage("کتاب باید حداقل یک درس داشته باشد.");
 
         RuleFor(x => x.LessonRequests)
             .Must(lessons => lessons.Select(l => l.LessonNumber).Distinct().Count() == lessons.Count)

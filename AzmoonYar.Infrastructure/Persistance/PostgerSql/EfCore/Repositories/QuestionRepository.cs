@@ -49,6 +49,10 @@ public class QuestionRepository(AzmoonYarDbContext context)
         {
             queryable = queryable.Where(x=>x.QuestionType == queryFilterSpec.QuestionType);
         }
+        if (queryFilterSpec.QuestionStatus is not null)
+        {
+            queryable = queryable.Where(x=>x.QuestionStatus == queryFilterSpec.QuestionStatus);
+        }
         var totalCount = await  queryable.CountAsync(cancellationToken);
         var totalPages = (int)Math.Ceiling(totalCount / (double)pageSize);
         var questions = await queryable.Skip(pageSize * (pageNumber - 1)).Take(pageSize).ToListAsync(cancellationToken);
@@ -114,5 +118,11 @@ public class QuestionRepository(AzmoonYarDbContext context)
             .GroupBy(x=>x.QuestionType)
             .Select(x=>new { Type = x.Key, Count = x.Count() })
             .ToDictionaryAsync(k=>k.Type, v=>v.Count,cancellationToken);
+    }
+
+    public async Task<int> CountAsync(long userId, CancellationToken cancellationToken = default)
+    {
+        return await Context.Questions.Where(x => x.UserId == userId)
+            .CountAsync(cancellationToken);
     }
 }

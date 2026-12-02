@@ -56,6 +56,12 @@ public class ExamRepository(AzmoonYarDbContext context) : RepositoryBase<Exam>(c
         return new PagedResult<Exam>(exams, pageNumber, pageSize, totalCount, totalPages);
     }
 
+    public async Task<int> CountAsync(long userId, CancellationToken cancellationToken = default)
+    {
+        return await Context.Exams.Where(x => x.UserId == userId)
+            .CountAsync(cancellationToken);
+    }
+
     public byte[] GenerateExamPdf(Exam exam)
     {
         QuestPDF.Settings.License = LicenseType.Community;

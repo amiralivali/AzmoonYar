@@ -27,22 +27,22 @@ public class DashboardService(IBookRepository bookRepository,
         CancellationToken cancellationToken)
     {
         var totalBooks =
-            await bookRepository.CountAsync(cancellationToken);
+            await bookRepository.CountAsync(userId,cancellationToken);
 
         var totalLessons =
-            await bookRepository.GetLessonCount(cancellationToken);
+            await bookRepository.GetLessonCount(userId,cancellationToken);
 
         var totalQuestions =
-            await questionRepository.CountAsync(cancellationToken);
+            await questionRepository.CountAsync(userId,cancellationToken);
 
         var totalExams =
-            await examRepository.CountAsync(cancellationToken);
+            await examRepository.CountAsync(userId,cancellationToken);
 
         var typeCounts =
             await questionRepository.CountByTypeAsync(userId,cancellationToken);
 
         var recentLogs =
-            await activityLogRepository.GetRecent(cancellationToken);
+            await activityLogRepository.GetRecent(userId,cancellationToken);
 
         return new SummaryDto(
             totalBooks,
