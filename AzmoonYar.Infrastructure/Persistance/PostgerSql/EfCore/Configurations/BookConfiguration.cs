@@ -13,7 +13,7 @@ public class BookConfiguration : IEntityTypeConfiguration<Book>
         builder.HasKey(x => x.Id);
         
         builder.Property(x => x.BookName)
-            .IsRequired(true)
+            .IsRequired()
             .HasMaxLength(BookConstants.BookNameMaxLength);
         
         builder.Property(x => x.BookSource)

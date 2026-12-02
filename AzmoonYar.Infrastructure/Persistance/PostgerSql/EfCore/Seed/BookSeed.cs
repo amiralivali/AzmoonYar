@@ -212,7 +212,285 @@ public class BookSeed
                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fthird-grade-social-studies.jpg",
                 UserId,
                 CreatedAt
-            }
+            },
+            
+            new
+             {
+                 Id = SystemBookIds.ThirdGradeQuran,
+                 BookName = "آموزش قرآن سوم ابتدایی",
+                 Grade = Grade.ElementaryThird,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fthird-grade-quran.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             // ==========================================
+             // Fourth Grade
+             // ==========================================
+             
+             new
+             {
+                 Id = SystemBookIds.FourthGradeQuran,
+                 BookName = "آموزش قرآن چهارم ابتدایی",
+                 Grade = Grade.ElementaryFourth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffourth-grade-quran.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FourthGradeHeavenlyGifts,
+                 BookName = "هدیه‌های آسمان چهارم ابتدایی",
+                 Grade = Grade.ElementaryFourth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffourth-grade-heavenly-gifts.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FourthGradePersian,
+                 BookName = "فارسی چهارم ابتدایی",
+                 Grade = Grade.ElementaryFourth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffourth-grade-persian.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FourthGradePersianWriting,
+                 BookName = "نگارش فارسی چهارم ابتدایی",
+                 Grade = Grade.ElementaryFourth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffourth-grade-persian-writing.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FourthGradeMath,
+                 BookName = "ریاضی چهارم ابتدایی",
+                 Grade = Grade.ElementaryFourth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffourth-grade-math.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FourthGradeScience,
+                 BookName = "علوم تجربی چهارم ابتدایی",
+                 Grade = Grade.ElementaryFourth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffourth-grade-science.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FourthGradeSocialStudies,
+                 BookName = "مطالعات اجتماعی چهارم ابتدایی",
+                 Grade = Grade.ElementaryFourth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffourth-grade-social-studies.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             // ==========================================
+             // Fifth Grade
+             // ==========================================
+             
+             new
+             {
+                 Id = SystemBookIds.FifthGradeQuran,
+                 BookName = "آموزش قرآن پنجم ابتدایی",
+                 Grade = Grade.ElementaryFifth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffifth-grade-quran.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FifthGradeHeavenlyGifts,
+                 BookName = "هدیه‌های آسمان پنجم ابتدایی",
+                 Grade = Grade.ElementaryFifth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffifth-grade-heavenly-gifts.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FifthGradePersian,
+                 BookName = "فارسی پنجم ابتدایی",
+                 Grade = Grade.ElementaryFifth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffifth-grade-persian.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FifthGradePersianWriting,
+                 BookName = "نگارش فارسی پنجم ابتدایی",
+                 Grade = Grade.ElementaryFifth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffifth-grade-persian-writing.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FifthGradeMath,
+                 BookName = "ریاضی پنجم ابتدایی",
+                 Grade = Grade.ElementaryFifth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffifth-grade-math.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FifthGradeScience,
+                 BookName = "علوم تجربی پنجم ابتدایی",
+                 Grade = Grade.ElementaryFifth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffifth-grade-science.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.FifthGradeSocialStudies,
+                 BookName = "مطالعات اجتماعی پنجم ابتدایی",
+                 Grade = Grade.ElementaryFifth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Ffifth-grade-social-studies.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             // ==========================================
+             // Sixth Grade
+             // ==========================================
+             
+             new
+             {
+                 Id = SystemBookIds.SixthGradeQuran,
+                 BookName = "آموزش قرآن ششم ابتدایی",
+                 Grade = Grade.ElementarySixth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fsixth-grade-quran.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.SixthGradeHeavenlyGifts,
+                 BookName = "هدیه‌های آسمان ششم ابتدایی",
+                 Grade = Grade.ElementarySixth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fsixth-grade-heavenly-gifts.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.SixthGradePersian,
+                 BookName = "فارسی ششم ابتدایی",
+                 Grade = Grade.ElementarySixth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fsixth-grade-persian.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.SixthGradePersianWriting,
+                 BookName = "نگارش فارسی ششم ابتدایی",
+                 Grade = Grade.ElementarySixth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fsixth-grade-persian-writing.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.SixthGradeMath,
+                 BookName = "ریاضی ششم ابتدایی",
+                 Grade = Grade.ElementarySixth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fsixth-grade-math.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.SixthGradeScience,
+                 BookName = "علوم تجربی ششم ابتدایی",
+                 Grade = Grade.ElementarySixth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fsixth-grade-science.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.SixthGradeSocialStudies,
+                 BookName = "مطالعات اجتماعی ششم ابتدایی",
+                 Grade = Grade.ElementarySixth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fsixth-grade-social-studies.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.SixthGradeThinkingAndResearch,
+                 BookName = "تفکر و پژوهش ششم ابتدایی",
+                 Grade = Grade.ElementarySixth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fsixth-grade-thinking-and-research.jpg",
+                 UserId,
+                 CreatedAt
+             },
+             
+             new
+             {
+                 Id = SystemBookIds.SixthGradeWorkAndTechnology,
+                 BookName = "کار و فناوری ششم ابتدایی",
+                 Grade = Grade.ElementarySixth,
+                 BookSource = BookSource.System,
+                 Picture = "https://azmoonyar.s3.ir-thr-at1.arvanstorage.ir/System-picture%2Fsixth-grade-work-and-technology.jpg",
+                 UserId,
+                 CreatedAt
+             }
+            
+            
         );
     }
 }

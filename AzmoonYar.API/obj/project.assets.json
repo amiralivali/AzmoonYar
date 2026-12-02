@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net10.0": {
       "Asp.Versioning.Abstractions/10.2.1": {
@@ -5393,8 +5393,7 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\USer\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\USer\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
@@ -5405,13 +5404,8 @@
       "packagesPath": "C:\\Users\\USer\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\USer\\RiderProjects\\AzmoonYar\\AzmoonYar.API\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\USer\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "C:\\Users\\USer\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -5423,6 +5417,7 @@
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
             "C:\\Users\\USer\\RiderProjects\\AzmoonYar\\AzmoonYar.Application\\AzmoonYar.Application.csproj": {
@@ -5451,6 +5446,7 @@
     },
     "frameworks": {
       "net10.0": {
+        "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
           "Asp.Versioning.Mvc": {
@@ -5946,12 +5942,6 @@
     }
   },
   "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://mirror-nuget.runflare.com/v3/index.json."
-    },
     {
       "code": "NU1902",
       "level": "Warning",
