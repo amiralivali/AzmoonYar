@@ -2,5 +2,5 @@
 
 public static class LessonConstants
 {
-    public const int LessonNameMaxLenght = 50;
+    public const int LessonNameMaxLenght = 200;
 }

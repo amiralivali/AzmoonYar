@@ -12,14 +12,11 @@ public class BookConfiguration : IEntityTypeConfiguration<Book>
     {
         builder.HasKey(x => x.Id);
         builder.Property(x => x.BookName)
-            .IsRequired()
+            .IsRequired(true)
             .HasMaxLength(BookConstants.BookNameMaxLength);
         builder.Property(x => x.BookSource)
             .IsRequired()
             .HasDefaultValue(BookSource.User);
-        builder.Property(x => x.BookDescription)
-            .IsRequired(false)
-            .HasMaxLength(BookConstants.BookDescriptionMaxLength);
         builder.HasIndex(x => x.BookName);
         builder.Property(x => x.Picture)
             .HasMaxLength(BookConstants.PictureMaxLenght);
